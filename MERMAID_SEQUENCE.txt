@@ -1,0 +1,37 @@
+sequenceDiagram
+    autonumber
+    actor P1 as Người chơi 1 (Host)
+    participant S as CoopServer (TCP 7777)
+    participant C as CoopClient
+    actor P2 as Người chơi 2 (Client)
+
+    Note over P1,S: UC01: Khởi tạo phòng Host
+    P1->>S: Bật TcpListener.Start(7777)
+    
+    Note over P2,S: UC02: Gia nhập phòng qua IP
+    P2->>C: Bấm Join Game (IP Host)
+    C->>S: TCP 3-Way Handshake
+    C->>S: Gửi ConnectRequest (Slot: Trump)
+    S-->>C: Phản hồi ConnectAccepted (Player ID: 1)
+    C-->>P2: Hiển thị phòng đủ 2/2 người
+
+    Note over P1,P2: UC03: Đồng bộ di chuyển & chiến đấu (Tick 30Hz)
+    P1->>S: Di chuyển Obama -> Gửi PlayerSyncData
+    S->>C: Broadcast PlayerSyncData (Obama X,Y,Z)
+    C->>P2: Nội suy Vector3.Lerp làm mượt
+    P2->>C: Bấm Attack1 -> Gửi CombatActionData
+    C->>S: Gửi CombatActionData
+    S-->>P1: Kích hoạt hoạt ảnh vung vũ khí
+
+    Note over P1,P2: UC04: Tương tác siêu xe ô tô chung
+    P1->>S: Lên ghế lái (F) -> Gửi VehicleSyncData
+    P2->>C: Lên ghế phụ (F) -> player1InCar = true
+    S->>C: Broadcast vị trí & vận tốc xe
+    C->>P2: Cập nhật xe chạy mượt mà trên phố
+
+    Note over P1,P2: UC05: Đấu Boss AI & Cứu thương hồi sinh
+    S->>C: Broadcast BossSyncData (Bill Gates HP, Skill)
+    Note over P1: P1 hết máu -> Trạng thái Wasted
+    P2->>C: Giữ phím cứu thương (TeammateRevive)
+    C->>S: Gửi CombatActionData (Revive)
+    S-->>P1: Hồi sinh 50% HP, tiếp tục chiến đấu

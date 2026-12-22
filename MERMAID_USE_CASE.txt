@@ -1,0 +1,23 @@
+flowchart LR
+    P1["Người chơi 1 (Host Player / Server)"]
+    P2["Người chơi 2 (Client Player)"]
+
+    subgraph AVNGameSystem ["HỆ THỐNG AVNGAME (PORT 7777)"]
+        UC01(["UC01: Khởi tạo phòng chơi (Host Game)"])
+        UC02(["UC02: Gia nhập phòng chơi (Join Game)"])
+        UC03(["UC03: Đồng bộ di chuyển & chiến đấu thời gian thực"])
+        UC04(["UC04: Tương tác phương tiện siêu xe ô tô chung"])
+        UC05(["UC05: Tác chiến Boss & Cứu thương hồi sinh"])
+    end
+
+    P1 --- UC01
+    P1 --- UC03
+    P1 --- UC04
+    P1 --- UC05
+
+    P2 --- UC02
+    P2 --- UC03
+    P2 --- UC04
+    P2 --- UC05
+
+    UC02 -.->|yêu cầu| UC01

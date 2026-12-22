@@ -1,0 +1,136 @@
+City Miami Boss Map — included assets
+Scene: Assets/Scenes/CityMiamiBossScene.unity
+Unity version: 6000.3.5f2
+
+Includes the saved City Miami boss scene and its editable source assets:
+- City Miami FBX and its textures
+- Army truck parking FBX and its textures
+- Miami explorer materials
+- ModernCity movement and follow-camera scripts
+- URP settings, Input System action asset, Packages manifest/lock, and ProjectSettings
+
+Files included under Assets:
+- Assets\city-miami-saints-crime-lords\source.meta
+- Assets\city-miami-saints-crime-lords\source\level2.fbx
+- Assets\city-miami-saints-crime-lords\source\level2.fbx.meta
+- Assets\city-miami-saints-crime-lords\textures.meta
+- Assets\city-miami-saints-crime-lords\textures\Airport_Diffuse.png
+- Assets\city-miami-saints-crime-lords\textures\Airport_Diffuse.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Atlas_MiamiVilla.png
+- Assets\city-miami-saints-crime-lords\textures\Atlas_MiamiVilla.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Fences_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Fences_Texture.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Signs_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Signs_Texture.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\Boulevard_Texture.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Crane_Diffuse.png
+- Assets\city-miami-saints-crime-lords\textures\Crane_Diffuse.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Fence.png
+- Assets\city-miami-saints-crime-lords\textures\Fence.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Ground_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\Ground_Texture.png.meta
+- Assets\city-miami-saints-crime-lords\textures\miami_Signs.png
+- Assets\city-miami-saints-crime-lords\textures\miami_Signs.png.meta
+- Assets\city-miami-saints-crime-lords\textures\PalmTree_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\PalmTree_Texture.png.meta
+- Assets\city-miami-saints-crime-lords\textures\Water_Texture.png
+- Assets\city-miami-saints-crime-lords\textures\Water_Texture.png.meta
+- Assets\CityMiami\MiamiExplorer_Skin.mat
+- Assets\CityMiami\MiamiExplorer_Skin.mat.meta
+- Assets\CityMiami\MiamiExplorer_Teal.mat
+- Assets\CityMiami\MiamiExplorer_Teal.mat.meta
+- Assets\InputSystem_Actions.inputactions
+- Assets\menu-map-army-extreme-car-driving-3d\source.meta
+- Assets\menu-map-army-extreme-car-driving-3d\source\army_truck_parking_base01.fbx
+- Assets\menu-map-army-extreme-car-driving-3d\source\army_truck_parking_base01.fbx.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\asphalt_plain_big.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\asphalt_plain_big.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Boiler_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Boiler_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\BrickSmallBrown_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\BrickSmallBrown_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Building01_2.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Building01_2.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Building01_fence.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Building01_fence.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Cactus.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Cactus.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Chainlink_fence.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Chainlink_fence.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\chainlink.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\chainlink.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Concrete.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Concrete.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\ConcreteFloors0041_5_M_dull.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\ConcreteFloors0041_5_M_dull.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Containers-mobile.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Containers-mobile.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\DoorsGreen_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\DoorsGreen_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Guard House.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Guard House.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Hummer_Top_d.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Hummer_Top_d.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MEP_DeadTree_01.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MEP_DeadTree_01.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MEP_Desert_Grass.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MEP_Desert_Grass.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalCorrugatedA.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalCorrugatedA.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalCorrugatedB.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalCorrugatedB.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalDiamondPlated_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalDiamondPlated_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalTrim_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MetalTrim_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MilitaryCrate_D.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\MilitaryCrate_D.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\modular_pavement_old.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\modular_pavement_old.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Plates.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Plates.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\RoadMarkings0008_L.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\RoadMarkings0008_L.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Roads0059_4_L.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\Roads0059_4_L.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\SandTile.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\SandTile.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\SiloRoof.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\SiloRoof.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\TilesPlainA_D.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\TilesPlainA_D.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\traffic_gate.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\traffic_gate.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WallStuccoA_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WallStuccoA_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WallStuccoB_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WallStuccoB_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WaterTC2.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WaterTC2.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WaterTowerA_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WaterTowerA_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WindowDarkA_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WindowDarkA_DM.png.meta
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WoodBox_DM.png
+- Assets\menu-map-army-extreme-car-driving-3d\textures\WoodBox_DM.png.meta
+- Assets\ModernCity\Scripts\ModernCityFollowCamera.cs
+- Assets\ModernCity\Scripts\ModernCityFollowCamera.cs.meta
+- Assets\ModernCity\Scripts\ModernCityPlayerController.cs
+- Assets\ModernCity\Scripts\ModernCityPlayerController.cs.meta
+- Assets\Scenes\CityMiamiBossScene.unity
+- Assets\Settings\DefaultVolumeProfile.asset
+- Assets\Settings\DefaultVolumeProfile.asset.meta
+- Assets\Settings\Mobile_Renderer.asset
+- Assets\Settings\Mobile_Renderer.asset.meta
+- Assets\Settings\Mobile_RPAsset.asset
+- Assets\Settings\Mobile_RPAsset.asset.meta
+- Assets\Settings\PC_Renderer.asset
+- Assets\Settings\PC_Renderer.asset.meta
+- Assets\Settings\PC_RPAsset.asset
+- Assets\Settings\PC_RPAsset.asset.meta
+- Assets\Settings\SampleSceneProfile.asset
+- Assets\Settings\SampleSceneProfile.asset.meta
+- Assets\Settings\UniversalRenderPipelineGlobalSettings.asset
+- Assets\Settings\UniversalRenderPipelineGlobalSettings.asset.meta
